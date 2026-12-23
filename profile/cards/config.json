@@ -1,0 +1,9 @@
+{
+ "username": "artory13",
+ "name": "ARTORY",
+ "role": "Luôn học hỏi, luôn sáng tạo",
+ "location": "Tuyên Quang, Việt Nam",
+ "photo": "avatar.png",
+ "about": [["đang làm game","hôm nay"],["đang học code","tuần này"],["bắt đầu code","2022"]],
+ "stack": ["JavaScript","TypeScript","React","Vite","Next.js","Tailwind CSS","Node.js","Express","Cloudflare Workers","Vercel","Git","GitHub","Rust","Python"]
+}
